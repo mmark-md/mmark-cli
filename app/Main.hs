@@ -22,7 +22,6 @@ import Data.Void
 import Development.GitRev
 import Lucid qualified as L
 import Options.Applicative hiding (ParseError)
-import Paths_mmark_cli (version)
 import System.Directory (makeAbsolute)
 import System.Exit (exitFailure)
 import Text.MMark qualified as MMark
@@ -32,6 +31,8 @@ import Text.Megaparsec qualified as M
 import Text.Megaparsec.Char qualified as MC
 import Text.Megaparsec.Char.Lexer qualified as MCL
 import Text.Mustache qualified as U
+
+import Paths_mmark_cli (version)
 
 -- | Entry point of the program.
 main :: IO ()
@@ -271,7 +272,7 @@ optsParser =
 -- and exit. Both the parser and the extensions report their errors as a
 -- 'ParseErrorBundle', so the two are presented in exactly the same way.
 orDie ::
-  (M.ShowErrorComponent e) =>
+  M.ShowErrorComponent e =>
   -- | Whether to print the errors in the JSON format
   Bool ->
   -- | The result to return, or the errors to print
@@ -287,7 +288,7 @@ orDie json result =
     Right x -> return x
 
 -- | Represent the given collection of errors as a 'Value'.
-errorsJson :: (M.ShowErrorComponent e) => ParseErrorBundle Text e -> Value
+errorsJson :: M.ShowErrorComponent e => ParseErrorBundle Text e -> Value
 errorsJson ParseErrorBundle{..} =
   Aeson.toJSON
     . fmap errorObj
