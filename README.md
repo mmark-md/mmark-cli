@@ -1,10 +1,9 @@
 # MMark CLI
 
-[![License BSD3](https://img.shields.io/badge/license-BSD3-brightgreen.svg)](http://opensource.org/licenses/BSD-3-Clause)
+[![License BSD3](https://img.shields.io/badge/license-BSD3-brightgreen.svg)](https://opensource.org/licenses/BSD-3-Clause)
 [![Hackage](https://img.shields.io/hackage/v/mmark-cli.svg?style=flat)](https://hackage.haskell.org/package/mmark-cli)
-[![Stackage Nightly](http://stackage.org/package/mmark-cli/badge/nightly)](http://stackage.org/nightly/package/mmark-cli)
-[![Stackage LTS](http://stackage.org/package/mmark-cli/badge/lts)](http://stackage.org/lts/package/mmark-cli)
-[![CI](https://github.com/mmark-md/mmark-cli/actions/workflows/ci.yaml/badge.svg)](https://github.com/mmark-md/mmark-cli/actions/workflows/ci.yaml)
+[![Stackage Nightly](https://www.stackage.org/package/mmark-cli/badge/nightly)](https://www.stackage.org/nightly/package/mmark-cli)
+[![Stackage LTS](https://www.stackage.org/package/mmark-cli/badge/lts)](https://www.stackage.org/lts/package/mmark-cli)
 
 * [Templates](#templates)
 * [Extensions](#extensions)
