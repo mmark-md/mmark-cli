@@ -42,7 +42,7 @@ executable mmark
     directory >=1.2.2 && <1.4,
     gitrev >=1.3 && <1.4,
     lucid >=2.6 && <3,
-    megaparsec >=8 && <10,
+    megaparsec >=8 && <11,
     mmark >=0.1 && <0.2,
     mmark-ext >=0.3 && <0.4,
     optparse-applicative >=0.14 && <0.20,
